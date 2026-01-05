@@ -1,0 +1,18 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+header, footer {
+  background-color: #0077b6;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+#map {
+  flex: 1;
+}
